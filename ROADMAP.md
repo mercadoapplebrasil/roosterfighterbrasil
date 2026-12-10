@@ -14,6 +14,7 @@ Atualizado em 09/12/2026.
 - [ ] Imagem de compartilhamento 1200×630 com arte própria (sem personagem oficial), twitter:card e JSON-LD (WebSite)
 - [ ] Link "Ir para o conteúdo" no começo do body e `id="conteudo"` no `<main>`
 - [ ] Link "Privacidade" no rodapé, apontando para `/privacidade/`
+- [ ] Seções que abrem e fecham (secoes.js, ver PADRAO.md)
 - [ ] Modo escuro por botão, com o claro como padrão (como todos os sites)
 
 ## Depois
