@@ -9,6 +9,7 @@ Atualizado em 09/12/2026.
 - [x] Arquivos do padrão (09/12): favicon.ico, favicon.svg, favicon-32, ícone da Tela de Início, ícones 192/512 e maskable, manifest, robots.txt, sitemap.xml, verificação do Search Console, página de Privacidade e 404 no visual do site (axe sem violação)
 - [x] Search Console verificado pelo arquivo HTML e sitemap enviado (09/12)
 - [x] Identidade visual (09/12): logo próprio de site de fã (marcas de garra, a do meio em gema), sem logo nem personagem oficial; ícones novos nos arquivos da raiz; imagem de compartilhamento pronta em /og.png (1200×630); guia em PDF e arquivos no Drive › DESENVOLVEDOR › SITES › Rooster Fighter Brasil
+- [x] **Versão 1.0 (10/12/2026): lançamento público.** O número da versão fica no rodapé; mudança grande daqui pra frente vira 1.1, 1.2…
 
 ## Próximos (em ordem): na próxima versão do index.html
 - [ ] Cabeçalho: trocar os ícones embutidos pelos arquivos (`/favicon.ico`, `/favicon.svg`, `/favicon-32.png`, `/apple-touch-icon.png`) e incluir `<link rel="manifest" href="/manifest.webmanifest">`
@@ -24,6 +25,7 @@ Atualizado em 09/12/2026.
 - [ ] Links de afiliado na conta única dos sites, quando o Vila decidir
 
 ## Checklist de toda mudança
+- O rodapé do próximo index.html precisa manter "Versão 1.0 · 10/12/2026" (ou a versão nova).
 - Upload novo do index.html: conferir antes se ele já traz os itens de "Próximos"; não apagar os outros arquivos do repositório.
 - Conferir em tela de celular e sem erro no console.
 - Se o site passar a guardar algo no navegador ou a usar outro serviço, atualizar a Privacidade (fonte/sites/paginas_apoio.py no repositório Bolaoloteca).
