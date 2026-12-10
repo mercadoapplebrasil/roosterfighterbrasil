@@ -7,6 +7,7 @@ Atualizado em 09/12/2026.
 ## Feito
 - [x] Site no ar com domínio próprio e HTTPS (09/12, 22h16)
 - [x] Arquivos do padrão (09/12): favicon.ico, favicon.svg, favicon-32, ícone da Tela de Início, ícones 192/512 e maskable, manifest, robots.txt, sitemap.xml, verificação do Search Console, página de Privacidade e 404 no visual do site (axe sem violação)
+- [x] Search Console verificado pelo arquivo HTML e sitemap enviado (09/12)
 
 ## Próximos (em ordem): na próxima versão do index.html
 - [ ] Cabeçalho: trocar os ícones embutidos pelos arquivos (`/favicon.ico`, `/favicon.svg`, `/favicon-32.png`, `/apple-touch-icon.png`) e incluir `<link rel="manifest" href="/manifest.webmanifest">`
@@ -14,7 +15,6 @@ Atualizado em 09/12/2026.
 - [ ] Link "Ir para o conteúdo" no começo do body e `id="conteudo"` no `<main>`
 - [ ] Link "Privacidade" no rodapé, apontando para `/privacidade/`
 - [ ] Modo escuro por botão, com o claro como padrão (como todos os sites)
-- [ ] Cadastrar no Search Console e enviar o sitemap
 
 ## Depois
 - [ ] Hospedar as fontes no próprio site (hoje vêm do jsDelivr)
