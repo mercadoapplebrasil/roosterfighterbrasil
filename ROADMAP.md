@@ -5,6 +5,7 @@ Guia de fã em português de Rooster Fighter: onde assistir, onde continuar no m
 Atualizado em 09/12/2026.
 
 ## Feito
+- [x] Notificações (10/12): sino no topo; novidade da série é mandada à mão pelo aviso.json
 - [x] Site no ar com domínio próprio e HTTPS (09/12, 22h16)
 - [x] Arquivos do padrão (09/12): favicon.ico, favicon.svg, favicon-32, ícone da Tela de Início, ícones 192/512 e maskable, manifest, robots.txt, sitemap.xml, verificação do Search Console, página de Privacidade e 404 no visual do site (axe sem violação)
 - [x] Search Console verificado pelo arquivo HTML e sitemap enviado (09/12)
